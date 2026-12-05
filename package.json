@@ -33,13 +33,13 @@
     "sqlite": "^3.47.2"
   },
   "dependencies": {
-    "@stacksjs/stx": "^0.2.913",
-    "@stacksjs/ts-cloud": "^0.16.10",
-    "stacks": "^0.75.628",
-    "ts-images": "^0.2.12"
+    "@stacksjs/stx": "^0.2.1012",
+    "@stacksjs/ts-cloud": "^0.16.161",
+    "stacks": "^0.75.794",
+    "ts-images": "^0.2.36"
   },
   "devDependencies": {
-    "better-dx": "^0.2.15"
+    "better-dx": "^0.2.44"
   },
   "git-hooks": {
     "pre-commit": {
